@@ -1,0 +1,31 @@
+ALGORITHM StatPhrase
+
+VAR 
+   c : CHARACTER
+   nbcaracteres : INTEGER
+   nbMots : INTEGER
+   nbVoyelles : INTEGER
+BEGIN
+       nbcaracteres := 0
+       nbMots := 1
+       nbVoyelles := 0
+
+       Read(c)
+
+       WHILE (c <> '.')DO
+       nbcaracteres := nbcaracteres + 1
+       IF (c = ' ') THEN
+       nbMots := nbMots + 1
+       END_IF
+
+        IF (c = 'a' OR c = 'e' OR c = 'i' OR c = 'o' OR c = 'u' OR c = 'y') THENpw
+    nbVoyelles := nbVoyelles + 1
+       END_IF 
+
+       Read(c)
+       END_WHILE
+
+       Write(nbcaracteres)
+       Write(nbMots)
+       Write(nbVoyelles)
+ END
