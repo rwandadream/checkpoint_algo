@@ -18,7 +18,7 @@ BEGIN
        nbMots := nbMots + 1
        END_IF
 
-        IF (c = 'a' OR c = 'e' OR c = 'i' OR c = 'o' OR c = 'u' OR c = 'y') THENpw
+        IF (c = 'a' OR c = 'A' OR c = 'e' OR c = 'E' OR c = 'i' OR c = 'I' OR c = 'o' OR c = 'O' OR c = 'u' OR c = 'U' OR c = 'y' OR c = 'Y') THEN
     nbVoyelles := nbVoyelles + 1
        END_IF 
 
